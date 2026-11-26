@@ -401,6 +401,9 @@ a { color: inherit; }
 }
 
 
+.zoomable { cursor: zoom-in; }
+.lightbox.single .lb-prev, .lightbox.single .lb-next { visibility: hidden; }
+
 /* FAQ */
 
 .faq { padding: clamp(4rem, 9vw, 7rem) 0; }
