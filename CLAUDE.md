@@ -12,6 +12,7 @@ Static one-page site for Casa Siesta, three family-run holiday apartments (Mar, 
 - Fonts are self-hosted in `docs/fonts/` (Bricolage Grotesque and Newsreader, latin + latin-ext woff2, SIL OFL); no Google Fonts requests. The two latin files are preloaded in every page.
 - Images are served as WebP (`docs/img/**/*.webp`). When adding a photo, convert the original with `magick in.heic -auto-orient -strip -resize ... -quality 74 out.webp`. Only `social.jpg`, `mar/01.jpg` and `house.jpg` stay JPEG, for link previews and structured data.
 - `docs/llms.txt`: plain-text summary for AI crawlers. Keep it in sync with the confirmed facts (prices, apartments, rules).
+- More owner photos (Oct 2024, listing-style, WhatsApp-compressed) are in `~/Projects/PasmanKuca/Slike/Pasman-foto/`. Sol's living room, kitchen and bedrooms were remodelled since then, so don't use those interiors; Sol's terrace, Sol's bathroom and the exterior shots are still accurate.
 - The FAQ section (`#faq`) has a matching `FAQPage` JSON-LD block in each page, generated from the visible questions and answers; update both together.
 - `backup/`: old QloApps database dump and files. Private and gitignored; never commit it.
 
