@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=17">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -296,7 +296,7 @@
         <h1 id="hero-title">Casa<br>Siesta<span class="h1-sub">Počitniški apartmaji na otoku Pašman</span></h1>
         <p class="hero-lede">Trije počitniški apartmaji v Neviđanah, ribiški vasi na mirnem otoku Pašman na Hrvaškem. Do plaže je približno 200 m, življenje pa teče počasi.</p>
         <div class="hero-actions">
-          <a class="btn btn-wa" href="https://wa.me/38598830940?text=Pozdravljeni%2C%20zanima%20me%20bivanje%20v%20Casa%20Siesta." target="_blank" rel="noopener">Povprašajte za termine in cene</a>
+          <a class="btn btn-wa" href="#enquiry">Povprašajte za termine in cene</a>
           <a class="btn btn-ghost" href="#apartments">Oglejte si apartmaja</a>
         </div>
         <ul class="hero-perks">
@@ -387,6 +387,23 @@
         </figure>
       </article>
 
+      <div class="wrap prices-block">
+        <h3 id="prices-title">Cene na noč</h3>
+        <div class="price-scroll">
+          <table class="price-table" aria-labelledby="prices-title">
+            <thead>
+              <tr><th scope="col">Apartma</th><th scope="col">1. junij – 14. julij</th><th scope="col">15. julij – 15. avgust</th><th scope="col">16. avgust – 30. september</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mar <span>do 5 oseb</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
+              <tr><th scope="row">Sol <span>do 5 oseb</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
+              <tr><th scope="row">Brisa <span>do 4 osebe</span></th><td>80 €</td><td>100 €</td><td>80 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="price-notes">Cene veljajo za celoten apartma na noč. Najkrajše bivanje je 7 noči, prispete pa lahko na kateri koli dan.</p>
+      </div>
+
       <div class="wrap">
         <div class="both">
           <h3>V vseh treh apartmajih</h3>
@@ -405,7 +422,6 @@
               <li>Izposoja deske SUP, kajakov in koles</li>
               <li>Kajenje ni dovoljeno</li>
             </ul>
-            <p class="prices">Cene veljajo na noč za celoten apartma. Mar in Sol: 100 €, od 15. julija do 15. avgusta pa 120 €. Brisa: 80 €, od 15. julija do 15. avgusta pa 100 €.</p>
             <p class="included"><strong>V ceni je vključeno:</strong> posteljnina, brisače, turistična taksa in končno čiščenje. Brez dodatnih stroškov.</p>
             <p class="season">Apartmaja oddajamo od junija do septembra. Najkrajše bivanje je 7 noči, prispete pa lahko na kateri koli dan. Ob prihodu vas pričakamo, če nas ni doma, pa ključe pustimo v skrinjici za ključe. Zgodnejši prihod in kasnejši odhod sta mogoča po dogovoru.</p>
             <p class="stars"><span aria-hidden="true">★★★</span> Vsi trije apartmaji so uradno kategorizirani s tremi zvezdicami.</p>
@@ -659,6 +675,44 @@
             <span class="way-value">info@casa-siesta.org</span>
           </a>
         </div>
+        <form id="enquiry" class="enquiry" novalidate>
+          <h3 class="enquiry-title">Preverite termin</h3>
+          <p class="enquiry-intro">Izpolnite, kar veste, in nam pošljite prek WhatsAppa ali e-pošte. Odgovorili vam bomo glede razpoložljivosti in cene.</p>
+          <div class="enquiry-grid">
+            <label class="f-apt">Apartma
+              <select name="apartment">
+                <option value="any">Kateri koli apartma</option>
+                <option value="Mar">Mar (do 5 oseb)</option>
+                <option value="Sol">Sol (do 5 oseb)</option>
+                <option value="Brisa">Brisa (do 4 osebe)</option>
+              </select>
+            </label>
+            <label>Prihod
+              <input type="date" name="arrival" required>
+            </label>
+            <label>Odhod
+              <input type="date" name="departure" required>
+            </label>
+            <label>Odrasli
+              <input type="number" name="adults" min="1" max="5" value="2" inputmode="numeric">
+            </label>
+            <label>Otroci
+              <input type="number" name="children" min="0" max="4" value="0" inputmode="numeric">
+            </label>
+            <label class="f-check"><input type="checkbox" name="pet"> S seboj pripeljemo hišnega ljubljenčka</label>
+            <label class="f-wide">Vaše ime
+              <input type="text" name="name" autocomplete="name">
+            </label>
+            <label class="f-wide">Sporočilo (neobvezno)
+              <textarea name="message" rows="3"></textarea>
+            </label>
+          </div>
+          <p class="enquiry-note" aria-live="polite"></p>
+          <div class="enquiry-actions">
+            <button type="submit" class="btn btn-wa" data-send="whatsapp">Pošlji prek WhatsAppa</button>
+            <button type="submit" class="btn btn-ghost-dark" data-send="email">Pošlji po e-pošti</button>
+          </div>
+        </form>
       </div>
     </section>
   </main>
@@ -712,7 +766,28 @@
   ]
 }
   </script>
-  <script src="/script.js?v=16" defer></script>
+  <script type="application/json" id="enquiry-data">
+{
+  "greeting": "Pozdravljeni, zanimata me razpoložljivost in cena.",
+  "apartment": "Apartma",
+  "any": "Kateri koli apartma",
+  "arrival": "Prihod",
+  "departure": "Odhod",
+  "nights": "noči",
+  "adults": "Odrasli",
+  "children": "Otroci",
+  "pet": "Hišni ljubljenček",
+  "yes": "da",
+  "name": "Ime",
+  "message": "Sporočilo",
+  "subject": "Povpraševanje Casa Siesta",
+  "errDates": "Izberite datum prihoda in odhoda.",
+  "errOrder": "Datum odhoda mora biti po datumu prihoda.",
+  "noteMin": "Najkrajše bivanje je 7 noči; povpraševanje nam lahko vseeno pošljete in bomo videli, kaj lahko storimo.",
+  "noteSeason": "Odprti smo od junija do septembra."
+}
+  </script>
+  <script src="/script.js?v=17" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "486e4387ed604080bcb2d69f591589e0"}'></script>
 </body>

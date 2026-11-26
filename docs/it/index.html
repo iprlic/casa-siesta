@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=17">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -296,7 +296,7 @@
         <h1 id="hero-title">Casa<br>Siesta<span class="h1-sub">Appartamenti per le vacanze sull'isola di Pašman</span></h1>
         <p class="hero-lede">Tre appartamenti per le vacanze a Neviđane, un villaggio di pescatori sulla tranquilla isola di Pašman, in Croazia. La spiaggia è a circa 200 m e qui la vita scorre lenta.</p>
         <div class="hero-actions">
-          <a class="btn btn-wa" href="https://wa.me/38598830940?text=Ciao%2C%20vorrei%20informazioni%20per%20un%20soggiorno%20a%20Casa%20Siesta." target="_blank" rel="noopener">Chiedete date e prezzi</a>
+          <a class="btn btn-wa" href="#enquiry">Chiedete date e prezzi</a>
           <a class="btn btn-ghost" href="#apartments">Scoprite gli appartamenti</a>
         </div>
         <ul class="hero-perks">
@@ -387,6 +387,23 @@
         </figure>
       </article>
 
+      <div class="wrap prices-block">
+        <h3 id="prices-title">Prezzi a notte</h3>
+        <div class="price-scroll">
+          <table class="price-table" aria-labelledby="prices-title">
+            <thead>
+              <tr><th scope="col">Appartamento</th><th scope="col">1 giugno – 14 luglio</th><th scope="col">15 luglio – 15 agosto</th><th scope="col">16 agosto – 30 settembre</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mar <span>fino a 5 ospiti</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
+              <tr><th scope="row">Sol <span>fino a 5 ospiti</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
+              <tr><th scope="row">Brisa <span>fino a 4 ospiti</span></th><td>80 €</td><td>100 €</td><td>80 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="price-notes">I prezzi si intendono per l'intero appartamento a notte. Il soggiorno minimo è di 7 notti e potete arrivare in qualsiasi giorno.</p>
+      </div>
+
       <div class="wrap">
         <div class="both">
           <h3>In tutti e tre gli appartamenti</h3>
@@ -405,7 +422,6 @@
               <li>Paddleboard, kayak e biciclette a disposizione</li>
               <li>Non fumatori</li>
             </ul>
-            <p class="prices">I prezzi sono per notte per l'intero appartamento. Mar e Sol: 100 €, dal 15 luglio al 15 agosto 120 €. Brisa: 80 €, dal 15 luglio al 15 agosto 100 €.</p>
             <p class="included"><strong>Incluso nel prezzo:</strong> biancheria da letto, asciugamani, tassa di soggiorno e pulizia finale. Nessun costo aggiuntivo.</p>
             <p class="season">Aperto da giugno a settembre. Il soggiorno minimo è di 7 notti e potete arrivare in qualsiasi giorno. Vi accogliamo al vostro arrivo oppure, se non ci siamo, vi lasciamo le chiavi in una cassetta portachiavi. Su richiesta sono possibili check-in anticipato e check-out posticipato.</p>
             <p class="stars"><span aria-hidden="true">★★★</span> Tutti e tre gli appartamenti sono classificati ufficialmente a tre stelle.</p>
@@ -659,6 +675,44 @@
             <span class="way-value">info@casa-siesta.org</span>
           </a>
         </div>
+        <form id="enquiry" class="enquiry" novalidate>
+          <h3 class="enquiry-title">Verificate le vostre date</h3>
+          <p class="enquiry-intro">Compilate quello che sapete e inviatecelo su WhatsApp o via e-mail. Vi risponderemo con la disponibilità e il prezzo.</p>
+          <div class="enquiry-grid">
+            <label class="f-apt">Appartamento
+              <select name="apartment">
+                <option value="any">Qualsiasi appartamento</option>
+                <option value="Mar">Mar (fino a 5)</option>
+                <option value="Sol">Sol (fino a 5)</option>
+                <option value="Brisa">Brisa (fino a 4)</option>
+              </select>
+            </label>
+            <label>Arrivo
+              <input type="date" name="arrival" required>
+            </label>
+            <label>Partenza
+              <input type="date" name="departure" required>
+            </label>
+            <label>Adulti
+              <input type="number" name="adults" min="1" max="5" value="2" inputmode="numeric">
+            </label>
+            <label>Bambini
+              <input type="number" name="children" min="0" max="4" value="0" inputmode="numeric">
+            </label>
+            <label class="f-check"><input type="checkbox" name="pet"> Portiamo un animale domestico</label>
+            <label class="f-wide">Il vostro nome
+              <input type="text" name="name" autocomplete="name">
+            </label>
+            <label class="f-wide">Messaggio (facoltativo)
+              <textarea name="message" rows="3"></textarea>
+            </label>
+          </div>
+          <p class="enquiry-note" aria-live="polite"></p>
+          <div class="enquiry-actions">
+            <button type="submit" class="btn btn-wa" data-send="whatsapp">Invia su WhatsApp</button>
+            <button type="submit" class="btn btn-ghost-dark" data-send="email">Invia via e-mail</button>
+          </div>
+        </form>
       </div>
     </section>
   </main>
@@ -712,7 +766,28 @@
   ]
 }
   </script>
-  <script src="/script.js?v=16" defer></script>
+  <script type="application/json" id="enquiry-data">
+{
+  "greeting": "Ciao, vorrei chiedere informazioni sulla disponibilità e sul prezzo.",
+  "apartment": "Appartamento",
+  "any": "Qualsiasi appartamento",
+  "arrival": "Arrivo",
+  "departure": "Partenza",
+  "nights": "notti",
+  "adults": "Adulti",
+  "children": "Bambini",
+  "pet": "Animale domestico",
+  "yes": "sì",
+  "name": "Nome",
+  "message": "Messaggio",
+  "subject": "Richiesta Casa Siesta",
+  "errDates": "Scegliete le date di arrivo e di partenza.",
+  "errOrder": "La data di partenza deve essere successiva alla data di arrivo.",
+  "noteMin": "Il nostro soggiorno minimo è di 7 notti; potete comunque inviare la richiesta e vedremo cosa possiamo fare.",
+  "noteSeason": "Siamo aperti da giugno a settembre."
+}
+  </script>
+  <script src="/script.js?v=17" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "486e4387ed604080bcb2d69f591589e0"}'></script>
 </body>

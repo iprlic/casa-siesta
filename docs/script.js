@@ -27,7 +27,7 @@ function show(i) {
   new Image().src = photos[(current + 1) % photos.length].src;
 }
 
-function open(list, index, from) {
+function openViewer(list, index, from) {
   photos = list;
   opener = from;
   show(index);
@@ -35,7 +35,7 @@ function open(list, index, from) {
 }
 
 document.querySelectorAll("[data-gallery] .g").forEach((btn) => {
-  btn.addEventListener("click", () => open(marPhotos, Number(btn.dataset.index), btn));
+  btn.addEventListener("click", () => openViewer(marPhotos, Number(btn.dataset.index), btn));
 });
 
 // Thumbnails end in "-sm"; the full-size file has the same name without it.
@@ -54,9 +54,9 @@ groups.forEach((group) => {
     el.classList.add("zoomable");
     el.tabIndex = 0;
     el.setAttribute("role", "button");
-    el.addEventListener("click", () => open(list, i, el));
+    el.addEventListener("click", () => openViewer(list, i, el));
     el.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(list, i, el); }
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openViewer(list, i, el); }
     });
   });
 });
@@ -98,4 +98,54 @@ if (trips) {
   const sync = () => { if (!small.matches) trips.open = true; };
   if (small.matches) trips.open = false;
   small.addEventListener("change", sync);
+}
+
+// Enquiry form: builds a complete message in the page's language and opens it in
+// WhatsApp or the email app. There is no server; nothing is stored.
+const form = document.getElementById("enquiry");
+if (form) {
+  const t = JSON.parse(document.getElementById("enquiry-data").textContent);
+  const note = form.querySelector(".enquiry-note");
+  const lang = document.documentElement.lang;
+  const fmt = (v) => new Intl.DateTimeFormat(lang, { day: "numeric", month: "long", year: "numeric" })
+    .format(new Date(v + "T12:00:00"));
+  let channel = "whatsapp";
+  form.querySelectorAll("[data-send]").forEach((b) => b.addEventListener("click", () => { channel = b.dataset.send; }));
+
+  // Departure can't be before arrival; default it to a week later.
+  const arr = form.arrival, dep = form.departure;
+  arr.min = new Date().toISOString().slice(0, 10);
+  arr.addEventListener("change", () => {
+    dep.min = arr.value;
+    if (arr.value && (!dep.value || dep.value <= arr.value)) {
+      const d = new Date(arr.value + "T12:00:00"); d.setDate(d.getDate() + 7);
+      dep.value = d.toISOString().slice(0, 10);
+    }
+  });
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    note.textContent = "";
+    if (!arr.value || !dep.value) { note.textContent = t.errDates; return; }
+    const nights = Math.round((new Date(dep.value) - new Date(arr.value)) / 86400000);
+    if (nights <= 0) { note.textContent = t.errOrder; return; }
+    const apt = form.apartment.value === "any" ? t.any : form.apartment.value;
+    const lines = [
+      t.greeting, "",
+      `${t.apartment}: ${apt}`,
+      `${t.arrival}: ${fmt(arr.value)}`,
+      `${t.departure}: ${fmt(dep.value)} (${nights} ${t.nights})`,
+      `${t.adults}: ${form.adults.value || 0}`,
+    ];
+    if (Number(form.children.value) > 0) lines.push(`${t.children}: ${form.children.value}`);
+    if (form.pet.checked) lines.push(`${t.pet}: ${t.yes}`);
+    if (form.name.value.trim()) lines.push(`${t.name}: ${form.name.value.trim()}`);
+    if (form.message.value.trim()) lines.push("", form.message.value.trim());
+    const text = lines.join("\n");
+    if (nights < 7) note.textContent = t.noteMin;
+    const url = channel === "email"
+      ? `mailto:info@casa-siesta.org?subject=${encodeURIComponent(t.subject)}&body=${encodeURIComponent(text)}`
+      : `https://wa.me/38598830940?text=${encodeURIComponent(text)}`;
+    if (channel === "email") window.location.href = url; else window.open(url, "_blank", "noopener");
+  });
 }

@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=17">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -296,7 +296,7 @@
         <h1 id="hero-title">Casa<br>Siesta<span class="h1-sub">Prázdninové apartmány na ostrově Pašman</span></h1>
         <p class="hero-lede">Tři prázdninové apartmány v Neviđanech, rybářské vesnici na klidném ostrově Pašman v Chorvatsku. Na pláž je to asi 200 m a život tu plyne pomalu.</p>
         <div class="hero-actions">
-          <a class="btn btn-wa" href="https://wa.me/38598830940?text=Dobr%C3%BD%20den%2C%20m%C3%A1m%20dotaz%20na%20ubytov%C3%A1n%C3%AD%20v%20Casa%20Siesta." target="_blank" rel="noopener">Zeptejte se na termíny a ceny</a>
+          <a class="btn btn-wa" href="#enquiry">Zeptejte se na termíny a ceny</a>
           <a class="btn btn-ghost" href="#apartments">Prohlédnout apartmány</a>
         </div>
         <ul class="hero-perks">
@@ -387,6 +387,23 @@
         </figure>
       </article>
 
+      <div class="wrap prices-block">
+        <h3 id="prices-title">Ceny za noc</h3>
+        <div class="price-scroll">
+          <table class="price-table" aria-labelledby="prices-title">
+            <thead>
+              <tr><th scope="col">Apartmán</th><th scope="col">1. června – 14. července</th><th scope="col">15. července – 15. srpna</th><th scope="col">16. srpna – 30. září</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mar <span>až 5 osob</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
+              <tr><th scope="row">Sol <span>až 5 osob</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
+              <tr><th scope="row">Brisa <span>až 4 osoby</span></th><td>80 €</td><td>100 €</td><td>80 €</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="price-notes">Ceny platí za celý apartmán a noc. Minimální pobyt je 7 nocí a přijet můžete kterýkoli den.</p>
+      </div>
+
       <div class="wrap">
         <div class="both">
           <h3>Všechny tři apartmány mají</h3>
@@ -405,7 +422,6 @@
               <li>Paddleboard, kajaky a kola k zapůjčení</li>
               <li>Nekuřácké</li>
             </ul>
-            <p class="prices">Ceny jsou za noc za celý apartmán. Mar a Sol: 100 €, od 15. července do 15. srpna 120 €. Brisa: 80 €, od 15. července do 15. srpna 100 €.</p>
             <p class="included"><strong>V ceně:</strong> ložní prádlo, ručníky, turistická taxa a závěrečný úklid. Žádné příplatky.</p>
             <p class="season">Otevřeno od června do září. Minimální pobyt je 7 nocí a přijet můžete kterýkoli den. Při příjezdu vás přivítáme, a pokud nebudeme doma, necháme vám klíče ve schránce na klíče. Dřívější příjezd a pozdější odjezd jsou možné po domluvě.</p>
             <p class="stars"><span aria-hidden="true">★★★</span> Všechny tři apartmány mají oficiální hodnocení tři hvězdičky.</p>
@@ -659,6 +675,44 @@
             <span class="way-value">info@casa-siesta.org</span>
           </a>
         </div>
+        <form id="enquiry" class="enquiry" novalidate>
+          <h3 class="enquiry-title">Ověřte si termín</h3>
+          <p class="enquiry-intro">Vyplňte, co víte, a pošlete nám to přes WhatsApp nebo e-mailem. Odpovíme vám, zda je volno, a sdělíme cenu.</p>
+          <div class="enquiry-grid">
+            <label class="f-apt">Apartmán
+              <select name="apartment">
+                <option value="any">Kterýkoli apartmán</option>
+                <option value="Mar">Mar (až 5)</option>
+                <option value="Sol">Sol (až 5)</option>
+                <option value="Brisa">Brisa (až 4)</option>
+              </select>
+            </label>
+            <label>Příjezd
+              <input type="date" name="arrival" required>
+            </label>
+            <label>Odjezd
+              <input type="date" name="departure" required>
+            </label>
+            <label>Dospělí
+              <input type="number" name="adults" min="1" max="5" value="2" inputmode="numeric">
+            </label>
+            <label>Děti
+              <input type="number" name="children" min="0" max="4" value="0" inputmode="numeric">
+            </label>
+            <label class="f-check"><input type="checkbox" name="pet"> Přijedeme s domácím mazlíčkem</label>
+            <label class="f-wide">Vaše jméno
+              <input type="text" name="name" autocomplete="name">
+            </label>
+            <label class="f-wide">Zpráva (nepovinné)
+              <textarea name="message" rows="3"></textarea>
+            </label>
+          </div>
+          <p class="enquiry-note" aria-live="polite"></p>
+          <div class="enquiry-actions">
+            <button type="submit" class="btn btn-wa" data-send="whatsapp">Poslat přes WhatsApp</button>
+            <button type="submit" class="btn btn-ghost-dark" data-send="email">Poslat e-mailem</button>
+          </div>
+        </form>
       </div>
     </section>
   </main>
@@ -712,7 +766,28 @@
   ]
 }
   </script>
-  <script src="/script.js?v=16" defer></script>
+  <script type="application/json" id="enquiry-data">
+{
+  "greeting": "Dobrý den, mám dotaz na volné termíny a cenu.",
+  "apartment": "Apartmán",
+  "any": "Kterýkoli apartmán",
+  "arrival": "Příjezd",
+  "departure": "Odjezd",
+  "nights": "nocí",
+  "adults": "Dospělí",
+  "children": "Děti",
+  "pet": "Domácí mazlíček",
+  "yes": "ano",
+  "name": "Jméno",
+  "message": "Zpráva",
+  "subject": "Dotaz – Casa Siesta",
+  "errDates": "Vyberte prosím datum příjezdu a odjezdu.",
+  "errOrder": "Datum odjezdu musí být po datu příjezdu.",
+  "noteMin": "Minimální pobyt je 7 nocí; dotaz nám ale klidně pošlete a uvidíme, co se dá dělat.",
+  "noteSeason": "Otevřeno máme od června do září."
+}
+  </script>
+  <script src="/script.js?v=17" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "486e4387ed604080bcb2d69f591589e0"}'></script>
 </body>

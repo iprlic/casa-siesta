@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=16">
+  <link rel="stylesheet" href="/styles.css?v=17">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -296,7 +296,7 @@
         <h1 id="hero-title">Casa<br>Siesta<span class="h1-sub">Holiday apartments on Pašman island</span></h1>
         <p class="hero-lede">Three holiday apartments in Neviđane, a fishing village on the quiet island of Pašman, Croatia. The beach is about 200 m away and the pace is slow.</p>
         <div class="hero-actions">
-          <a class="btn btn-wa" href="https://wa.me/38598830940?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20staying%20at%20Casa%20Siesta." target="_blank" rel="noopener">Ask about dates and prices</a>
+          <a class="btn btn-wa" href="#enquiry">Ask about dates and prices</a>
           <a class="btn btn-ghost" href="#apartments">See the apartments</a>
         </div>
         <ul class="hero-perks">
@@ -387,6 +387,23 @@
         </figure>
       </article>
 
+      <div class="wrap prices-block">
+        <h3 id="prices-title">Prices per night</h3>
+        <div class="price-scroll">
+          <table class="price-table" aria-labelledby="prices-title">
+            <thead>
+              <tr><th scope="col">Apartment</th><th scope="col">1 June – 14 July</th><th scope="col">15 July – 15 August</th><th scope="col">16 August – 30 September</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Mar <span>up to 5 guests</span></th><td>€100</td><td>€120</td><td>€100</td></tr>
+              <tr><th scope="row">Sol <span>up to 5 guests</span></th><td>€100</td><td>€120</td><td>€100</td></tr>
+              <tr><th scope="row">Brisa <span>up to 4 guests</span></th><td>€80</td><td>€100</td><td>€80</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="price-notes">Prices are for the whole apartment per night. The minimum stay is 7 nights, and you can arrive on any day.</p>
+      </div>
+
       <div class="wrap">
         <div class="both">
           <h3>All three apartments have</h3>
@@ -405,7 +422,6 @@
               <li>Paddleboard, kayaks and bikes to borrow</li>
               <li>Non-smoking</li>
             </ul>
-            <p class="prices">Prices are per night for the whole apartment. Mar and Sol: €100, or €120 from 15 July to 15 August. Brisa: €80, or €100 from 15 July to 15 August.</p>
             <p class="included"><strong>Included in the price:</strong> bed linen, towels, tourist tax and final cleaning. No extra charges.</p>
             <p class="season">Open from June to September. The minimum stay is 7 nights, and you can arrive on any day. We meet you when you arrive, or leave the keys in a key box if we're away. Early check-in and late check-out are possible on request.</p>
             <p class="stars"><span aria-hidden="true">★★★</span> All three apartments are officially rated three stars.</p>
@@ -659,6 +675,44 @@
             <span class="way-value">info@casa-siesta.org</span>
           </a>
         </div>
+        <form id="enquiry" class="enquiry" novalidate>
+          <h3 class="enquiry-title">Check your dates</h3>
+          <p class="enquiry-intro">Fill in what you know and send it to us on WhatsApp or by email. We'll reply with availability and the price.</p>
+          <div class="enquiry-grid">
+            <label class="f-apt">Apartment
+              <select name="apartment">
+                <option value="any">Any apartment</option>
+                <option value="Mar">Mar (up to 5)</option>
+                <option value="Sol">Sol (up to 5)</option>
+                <option value="Brisa">Brisa (up to 4)</option>
+              </select>
+            </label>
+            <label>Arrival
+              <input type="date" name="arrival" required>
+            </label>
+            <label>Departure
+              <input type="date" name="departure" required>
+            </label>
+            <label>Adults
+              <input type="number" name="adults" min="1" max="5" value="2" inputmode="numeric">
+            </label>
+            <label>Children
+              <input type="number" name="children" min="0" max="4" value="0" inputmode="numeric">
+            </label>
+            <label class="f-check"><input type="checkbox" name="pet"> We're bringing a pet</label>
+            <label class="f-wide">Your name
+              <input type="text" name="name" autocomplete="name">
+            </label>
+            <label class="f-wide">Message (optional)
+              <textarea name="message" rows="3"></textarea>
+            </label>
+          </div>
+          <p class="enquiry-note" aria-live="polite"></p>
+          <div class="enquiry-actions">
+            <button type="submit" class="btn btn-wa" data-send="whatsapp">Send on WhatsApp</button>
+            <button type="submit" class="btn btn-ghost-dark" data-send="email">Send by email</button>
+          </div>
+        </form>
       </div>
     </section>
   </main>
@@ -712,7 +766,28 @@
   ]
 }
   </script>
-  <script src="/script.js?v=16" defer></script>
+  <script type="application/json" id="enquiry-data">
+{
+  "greeting": "Hi, I'd like to ask about availability and the price.",
+  "apartment": "Apartment",
+  "any": "Any apartment",
+  "arrival": "Arrival",
+  "departure": "Departure",
+  "nights": "nights",
+  "adults": "Adults",
+  "children": "Children",
+  "pet": "Pet",
+  "yes": "yes",
+  "name": "Name",
+  "message": "Message",
+  "subject": "Casa Siesta enquiry",
+  "errDates": "Please choose your arrival and departure dates.",
+  "errOrder": "The departure date has to be after the arrival date.",
+  "noteMin": "Our minimum stay is 7 nights; you can still send the enquiry and we'll see what we can do.",
+  "noteSeason": "We're open from June to September."
+}
+  </script>
+  <script src="/script.js?v=17" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "486e4387ed604080bcb2d69f591589e0"}'></script>
 </body>
