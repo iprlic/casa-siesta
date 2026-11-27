@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=17">
+  <link rel="stylesheet" href="/styles.css?v=18">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -118,8 +118,8 @@
       "hr",
       "en"
     ],
-    "priceRange": "€80–€120 per night",
-    "description": "Three family-run holiday apartments (Mar, Brisa and Sol) in Neviđane on Pašman island, Croatia, about 200 m from the village beach. Open June to September, minimum stay 7 nights, pets welcome.",
+    "priceRange": "€80–€320 per night",
+    "description": "Three family-run holiday apartments (Mar, Brisa and Sol) in Neviđane on Pašman island, Croatia, about 200 m from the village beach. The apartments can also be rented together as a whole house for up to 14 guests. Open June to September, minimum stay 7 nights, pets welcome.",
     "containsPlace": [
       {
         "@type": "Apartment",
@@ -222,6 +222,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Mar zabírá celé horní patro se střešní terasou a vejde se do něj až 5 osob. Sol je v přízemí s krytou terasou a je také pro až 5 osob. Brisa je menší apartmán v přízemí pro až 4 osoby."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Můžeme si pronajmout celý dům?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ano. Všechny tři apartmány dohromady pojmou až 14 osob a každý má vlastní vchod. Celý dům stojí 260 € za noc, od 15. července do 15. srpna 320 €, se stejným minimálním pobytem 7 nocí."
         }
       },
       {
@@ -398,6 +406,7 @@
               <tr><th scope="row">Mar <span>až 5 osob</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
               <tr><th scope="row">Sol <span>až 5 osob</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
               <tr><th scope="row">Brisa <span>až 4 osoby</span></th><td>80 €</td><td>100 €</td><td>80 €</td></tr>
+              <tr class="row-house"><th scope="row">Celý dům <span>Mar, Sol a Brisa, až 14 osob</span></th><td>260 €</td><td>320 €</td><td>260 €</td></tr>
             </tbody>
           </table>
         </div>
@@ -638,6 +647,10 @@
             <p>Mar zabírá celé horní patro se střešní terasou a vejde se do něj až 5 osob. Sol je v přízemí s krytou terasou a je také pro až 5 osob. Brisa je menší apartmán v přízemí pro až 4 osoby.</p>
           </details>
           <details class="faq-item">
+            <summary>Můžeme si pronajmout celý dům?</summary>
+            <p>Ano. Všechny tři apartmány dohromady pojmou až 14 osob a každý má vlastní vchod. Celý dům stojí 260 € za noc, od 15. července do 15. srpna 320 €, se stejným minimálním pobytem 7 nocí.</p>
+          </details>
+          <details class="faq-item">
             <summary>Máte dětskou postýlku a jídelní židličku?</summary>
             <p>Ano, máme obojí. Stačí nám dát vědět při rezervaci.</p>
           </details>
@@ -685,6 +698,7 @@
                 <option value="Mar">Mar (až 5)</option>
                 <option value="Sol">Sol (až 5)</option>
                 <option value="Brisa">Brisa (až 4)</option>
+                <option value="house">Celý dům (až 14)</option>
               </select>
             </label>
             <label>Příjezd
@@ -694,10 +708,10 @@
               <input type="date" name="departure" required>
             </label>
             <label>Dospělí
-              <input type="number" name="adults" min="1" max="5" value="2" inputmode="numeric">
+              <input type="number" name="adults" min="1" max="14" value="2" inputmode="numeric">
             </label>
             <label>Děti
-              <input type="number" name="children" min="0" max="4" value="0" inputmode="numeric">
+              <input type="number" name="children" min="0" max="13" value="0" inputmode="numeric">
             </label>
             <label class="f-check"><input type="checkbox" name="pet"> Přijedeme s domácím mazlíčkem</label>
             <label class="f-wide">Vaše jméno
@@ -784,10 +798,11 @@
   "errDates": "Vyberte prosím datum příjezdu a odjezdu.",
   "errOrder": "Datum odjezdu musí být po datu příjezdu.",
   "noteMin": "Minimální pobyt je 7 nocí; dotaz nám ale klidně pošlete a uvidíme, co se dá dělat.",
-  "noteSeason": "Otevřeno máme od června do září."
+  "noteSeason": "Otevřeno máme od června do září.",
+  "house": "Celý dům"
 }
   </script>
-  <script src="/script.js?v=17" defer></script>
+  <script src="/script.js?v=18" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "486e4387ed604080bcb2d69f591589e0"}'></script>
 </body>

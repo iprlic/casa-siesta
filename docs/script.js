@@ -129,7 +129,8 @@ if (form) {
     if (!arr.value || !dep.value) { note.textContent = t.errDates; return; }
     const nights = Math.round((new Date(dep.value) - new Date(arr.value)) / 86400000);
     if (nights <= 0) { note.textContent = t.errOrder; return; }
-    const apt = form.apartment.value === "any" ? t.any : form.apartment.value;
+    const v = form.apartment.value;
+    const apt = v === "any" ? t.any : v === "house" ? t.house : v;
     const lines = [
       t.greeting, "",
       `${t.apartment}: ${apt}`,

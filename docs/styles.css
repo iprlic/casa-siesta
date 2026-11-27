@@ -417,6 +417,7 @@ a { color: inherit; }
 .price-table tbody th span { display: block; font-weight: 400; font-size: .85rem; color: var(--pine); }
 .price-table td { font-size: 1.15rem; font-variant-numeric: tabular-nums; }
 .price-table tbody th, .price-table thead th:first-child { position: sticky; left: 0; background: var(--stone); }
+.price-table .row-house th, .price-table .row-house td { border-top: 2px solid var(--sea); }
 .price-notes { margin: .9rem 0 0; font-size: 1rem; color: var(--pine); max-width: 44rem; }
 
 /* Enquiry form */

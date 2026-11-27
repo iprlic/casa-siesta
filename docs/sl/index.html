@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=17">
+  <link rel="stylesheet" href="/styles.css?v=18">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -118,8 +118,8 @@
       "hr",
       "en"
     ],
-    "priceRange": "€80–€120 per night",
-    "description": "Three family-run holiday apartments (Mar, Brisa and Sol) in Neviđane on Pašman island, Croatia, about 200 m from the village beach. Open June to September, minimum stay 7 nights, pets welcome.",
+    "priceRange": "€80–€320 per night",
+    "description": "Three family-run holiday apartments (Mar, Brisa and Sol) in Neviđane on Pašman island, Croatia, about 200 m from the village beach. The apartments can also be rented together as a whole house for up to 14 guests. Open June to September, minimum stay 7 nights, pets welcome.",
     "containsPlace": [
       {
         "@type": "Apartment",
@@ -222,6 +222,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Mar zavzema celo zgornje nadstropje s strešno teraso in sprejme do 5 oseb. Sol je v pritličju s pokrito teraso in prav tako sprejme do 5 oseb. Brisa je manjši apartma v pritličju za do 4 osebe."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Ali lahko najamemo celo hišo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Da. Vsi trije apartmaji skupaj sprejmejo do 14 oseb, vsak ima svoj vhod. Cela hiša stane 260 € na noč, od 15. julija do 15. avgusta pa 320 €, z enakim najkrajšim bivanjem 7 noči."
         }
       },
       {
@@ -398,6 +406,7 @@
               <tr><th scope="row">Mar <span>do 5 oseb</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
               <tr><th scope="row">Sol <span>do 5 oseb</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
               <tr><th scope="row">Brisa <span>do 4 osebe</span></th><td>80 €</td><td>100 €</td><td>80 €</td></tr>
+              <tr class="row-house"><th scope="row">Cela hiša <span>Mar, Sol in Brisa, do 14 oseb</span></th><td>260 €</td><td>320 €</td><td>260 €</td></tr>
             </tbody>
           </table>
         </div>
@@ -638,6 +647,10 @@
             <p>Mar zavzema celo zgornje nadstropje s strešno teraso in sprejme do 5 oseb. Sol je v pritličju s pokrito teraso in prav tako sprejme do 5 oseb. Brisa je manjši apartma v pritličju za do 4 osebe.</p>
           </details>
           <details class="faq-item">
+            <summary>Ali lahko najamemo celo hišo?</summary>
+            <p>Da. Vsi trije apartmaji skupaj sprejmejo do 14 oseb, vsak ima svoj vhod. Cela hiša stane 260 € na noč, od 15. julija do 15. avgusta pa 320 €, z enakim najkrajšim bivanjem 7 noči.</p>
+          </details>
+          <details class="faq-item">
             <summary>Ali imate otroško posteljico in stolček za hranjenje?</summary>
             <p>Da, imamo oboje. Le sporočite nam ob rezervaciji.</p>
           </details>
@@ -685,6 +698,7 @@
                 <option value="Mar">Mar (do 5 oseb)</option>
                 <option value="Sol">Sol (do 5 oseb)</option>
                 <option value="Brisa">Brisa (do 4 osebe)</option>
+                <option value="house">Cela hiša (do 14 oseb)</option>
               </select>
             </label>
             <label>Prihod
@@ -694,10 +708,10 @@
               <input type="date" name="departure" required>
             </label>
             <label>Odrasli
-              <input type="number" name="adults" min="1" max="5" value="2" inputmode="numeric">
+              <input type="number" name="adults" min="1" max="14" value="2" inputmode="numeric">
             </label>
             <label>Otroci
-              <input type="number" name="children" min="0" max="4" value="0" inputmode="numeric">
+              <input type="number" name="children" min="0" max="13" value="0" inputmode="numeric">
             </label>
             <label class="f-check"><input type="checkbox" name="pet"> S seboj pripeljemo hišnega ljubljenčka</label>
             <label class="f-wide">Vaše ime
@@ -784,10 +798,11 @@
   "errDates": "Izberite datum prihoda in odhoda.",
   "errOrder": "Datum odhoda mora biti po datumu prihoda.",
   "noteMin": "Najkrajše bivanje je 7 noči; povpraševanje nam lahko vseeno pošljete in bomo videli, kaj lahko storimo.",
-  "noteSeason": "Odprti smo od junija do septembra."
+  "noteSeason": "Odprti smo od junija do septembra.",
+  "house": "Cela hiša"
 }
   </script>
-  <script src="/script.js?v=17" defer></script>
+  <script src="/script.js?v=18" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "486e4387ed604080bcb2d69f591589e0"}'></script>
 </body>

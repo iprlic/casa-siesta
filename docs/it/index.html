@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=17">
+  <link rel="stylesheet" href="/styles.css?v=18">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -118,8 +118,8 @@
       "hr",
       "en"
     ],
-    "priceRange": "€80–€120 per night",
-    "description": "Three family-run holiday apartments (Mar, Brisa and Sol) in Neviđane on Pašman island, Croatia, about 200 m from the village beach. Open June to September, minimum stay 7 nights, pets welcome.",
+    "priceRange": "€80–€320 per night",
+    "description": "Three family-run holiday apartments (Mar, Brisa and Sol) in Neviđane on Pašman island, Croatia, about 200 m from the village beach. The apartments can also be rented together as a whole house for up to 14 guests. Open June to September, minimum stay 7 nights, pets welcome.",
     "containsPlace": [
       {
         "@type": "Apartment",
@@ -222,6 +222,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Mar occupa l'intero piano superiore, ha una terrazza sul tetto e ospita fino a 5 persone. Sol è al piano terra, ha una terrazza coperta e ospita anch'esso fino a 5 persone. Brisa è l'appartamento più piccolo al piano terra, per un massimo di 4 persone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Possiamo affittare tutta la casa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sì. I tre appartamenti insieme ospitano fino a 14 persone e ognuno ha un ingresso indipendente. Tutta la casa costa 260 € a notte, 320 € dal 15 luglio al 15 agosto, con lo stesso soggiorno minimo di 7 notti."
         }
       },
       {
@@ -398,6 +406,7 @@
               <tr><th scope="row">Mar <span>fino a 5 ospiti</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
               <tr><th scope="row">Sol <span>fino a 5 ospiti</span></th><td>100 €</td><td>120 €</td><td>100 €</td></tr>
               <tr><th scope="row">Brisa <span>fino a 4 ospiti</span></th><td>80 €</td><td>100 €</td><td>80 €</td></tr>
+              <tr class="row-house"><th scope="row">Tutta la casa <span>Mar, Sol e Brisa, fino a 14 ospiti</span></th><td>260 €</td><td>320 €</td><td>260 €</td></tr>
             </tbody>
           </table>
         </div>
@@ -638,6 +647,10 @@
             <p>Mar occupa l'intero piano superiore, ha una terrazza sul tetto e ospita fino a 5 persone. Sol è al piano terra, ha una terrazza coperta e ospita anch'esso fino a 5 persone. Brisa è l'appartamento più piccolo al piano terra, per un massimo di 4 persone.</p>
           </details>
           <details class="faq-item">
+            <summary>Possiamo affittare tutta la casa?</summary>
+            <p>Sì. I tre appartamenti insieme ospitano fino a 14 persone e ognuno ha un ingresso indipendente. Tutta la casa costa 260 € a notte, 320 € dal 15 luglio al 15 agosto, con lo stesso soggiorno minimo di 7 notti.</p>
+          </details>
+          <details class="faq-item">
             <summary>Avete una culla e un seggiolone?</summary>
             <p>Sì, abbiamo entrambi. Basta dircelo al momento della prenotazione.</p>
           </details>
@@ -685,6 +698,7 @@
                 <option value="Mar">Mar (fino a 5)</option>
                 <option value="Sol">Sol (fino a 5)</option>
                 <option value="Brisa">Brisa (fino a 4)</option>
+                <option value="house">Tutta la casa (fino a 14)</option>
               </select>
             </label>
             <label>Arrivo
@@ -694,10 +708,10 @@
               <input type="date" name="departure" required>
             </label>
             <label>Adulti
-              <input type="number" name="adults" min="1" max="5" value="2" inputmode="numeric">
+              <input type="number" name="adults" min="1" max="14" value="2" inputmode="numeric">
             </label>
             <label>Bambini
-              <input type="number" name="children" min="0" max="4" value="0" inputmode="numeric">
+              <input type="number" name="children" min="0" max="13" value="0" inputmode="numeric">
             </label>
             <label class="f-check"><input type="checkbox" name="pet"> Portiamo un animale domestico</label>
             <label class="f-wide">Il vostro nome
@@ -784,10 +798,11 @@
   "errDates": "Scegliete le date di arrivo e di partenza.",
   "errOrder": "La data di partenza deve essere successiva alla data di arrivo.",
   "noteMin": "Il nostro soggiorno minimo è di 7 notti; potete comunque inviare la richiesta e vedremo cosa possiamo fare.",
-  "noteSeason": "Siamo aperti da giugno a settembre."
+  "noteSeason": "Siamo aperti da giugno a settembre.",
+  "house": "Tutta la casa"
 }
   </script>
-  <script src="/script.js?v=17" defer></script>
+  <script src="/script.js?v=18" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "486e4387ed604080bcb2d69f591589e0"}'></script>
 </body>
