@@ -16,6 +16,7 @@ Static one-page site for Casa Siesta, three family-run holiday apartments (Mar, 
 - Prices appear in four places that must stay in sync: the price table (`.prices-block`), each apartment's Price fact row, the hero badge ("From €80"), and the JSON-LD (`priceRange`, apartment descriptions) plus `llms.txt`.
 - The enquiry form (`#enquiry`) builds a WhatsApp or email message in the page's language from the labels in each page's `<script type="application/json" id="enquiry-data">`. No server, nothing stored. The hero button links to it.
 - The FAQ section (`#faq`) has a matching `FAQPage` JSON-LD block in each page, generated from the visible questions and answers; update both together.
+- Cloudflare Web Analytics beacon (token `b1b96d29f8404a1cb64f0145b05ea2eb`, site `casa-siesta.org`) sits before `</body>` in all 7 pages and `404.html`. It's cookieless, so no consent banner is needed. Stats: Cloudflare dashboard → Analytics & Logs → Web analytics.
 - `backup/`: old QloApps database dump and files. Private and gitignored; never commit it.
 
 ## Rules
