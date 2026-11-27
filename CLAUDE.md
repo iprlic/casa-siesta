@@ -28,7 +28,7 @@ Static one-page site for Casa Siesta, three family-run holiday apartments (Mar, 
 
 ## Confirmed facts
 
-- All three apartments officially rated 3 stars. Open June to September. Minimum stay 7 nights, arrival on any day (no fixed changeover day). Non-smoking. Hosts meet guests in person, or leave keys in a key box when away; early check-in/late check-out on request. Check-in from 14:00, check-out by 10:00.
+- All three apartments officially rated 3 stars. Open June to September. Minimum stay 5 nights, or 7 nights from 15 July to 15 August (same as the high-season price period); arrival on any day (no fixed changeover day). Non-smoking. Hosts meet guests in person, or leave keys in a key box when away; early check-in/late check-out on request. Check-in from 14:00, check-out by 10:00.
 - Mar: upper floor, about 51 m² (partly under the sloping roof), two bedrooms (one double bed, one with two single beds) plus a sofa bed, sleeps up to 5, roof terrace with pergola (~36 m²), balcony (~9 m²).
 - Brisa: ground floor under Mar's roof terrace, about 30 m², one bedroom, living room with a new kitchen (2026), one bathroom with shower and toilet (NOT a separate toilet); bunk bed plus a sofa bed that opens into a double; sleeps up to 4; uses the garden. No internal doors to Sol. Regular front door (the old garage door is gone).
 - Sol: rest of the ground floor, about 51 m², two bedrooms (queen-size bed; bunk bed + single bed), living room with kitchen and dining area (dark wood kitchen with dishwasher), bathroom; sleeps up to 5; covered terrace under a vine and awning (the 'shaded terrace' photo is Sol's, not Brisa's). Same amenities as Mar.
@@ -40,7 +40,7 @@ Static one-page site for Casa Siesta, three family-run holiday apartments (Mar, 
 - Ferries (checked on jadrolinija.hr, 2026-10-26): the Zadar–Preko car ferry leaves from Gaženica port, 25 min; the city-harbour line 409 is foot passengers only. Biograd–Tkon takes 20 min.
 - Travel times were checked with OSRM (OpenStreetMap routing) on 2026-10-26: Preko ferry to house ~30 min, Tkon ferry to house ~15 min, Zadar airport ~1.5 h incl. ferry, Split airport ~2.5 h incl. ferry.
 - All three apartments: air conditioning, Wi-Fi, kitchen with dishwasher, washing machine, free parking.
-- Prices per night, whole apartment: Mar and Sol €100, €120 from 15 July to 15 August; Brisa €80, €100 from 15 July to 15 August. Whole house (all three, up to 14 guests): €260, €320 from 15 July to 15 August, same 7-night minimum, offered all season. The price includes bed linen, towels, tourist tax and final cleaning.
+- Prices per night, whole apartment: Mar and Sol €100, €120 from 15 July to 15 August; Brisa €80, €100 from 15 July to 15 August. Whole house (all three, up to 14 guests): €260, €320 from 15 July to 15 August, same minimum stay, offered all season. The price includes bed linen, towels, tourist tax and final cleaning.
 - Doctor and dentist in Neviđane. Restaurant in the village. Nearest supermarket in Mali Pašman (about 3 km). ATM in Pašman village (5 km). Pharmacy and ferry to Biograd in Tkon (10 km).
 
 ## Preview and publish

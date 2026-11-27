@@ -143,7 +143,16 @@ if (form) {
     if (form.name.value.trim()) lines.push(`${t.name}: ${form.name.value.trim()}`);
     if (form.message.value.trim()) lines.push("", form.message.value.trim());
     const text = lines.join("\n");
-    if (nights < 7) note.textContent = t.noteMin;
+    // 7 nights if any night falls between 15 July and 15 August, otherwise 5.
+    const high = (() => {
+      for (let d = new Date(arr.value + "T12:00:00"); d < new Date(dep.value + "T12:00:00"); d.setDate(d.getDate() + 1)) {
+        const md = (d.getMonth() + 1) * 100 + d.getDate();
+        if (md >= 715 && md <= 815) return true;
+      }
+      return false;
+    })();
+    const min = high ? 7 : 5;
+    if (nights < min) note.textContent = t.noteMin.replace("{min}", min);
     const url = channel === "email"
       ? `mailto:info@casa-siesta.org?subject=${encodeURIComponent(t.subject)}&body=${encodeURIComponent(text)}`
       : `https://wa.me/38598830940?text=${encodeURIComponent(text)}`;
