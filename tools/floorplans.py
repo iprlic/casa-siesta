@@ -7,7 +7,9 @@ Walls come from a horizontal cut through the owners' FreeCAD model
 and 3.5 m (upper floor), saved in floorplans-walls.json. The ground floor was corrected
 by hand on 2026-11-28 (the wall above Sol's kitchen runs straight through, so the
 bathroom is bigger); the model itself still has the old wall. Brisa's back terrace is
-the owner's estimate and is not in the model either. Room areas are net, inside walls.
+the owner's estimate and is not in the model either.
+Brisa's bathroom's bottom outer wall is 1.6 cm thick in the model; here it is 30 cm like
+the other outer walls. Room areas are net, inside walls.
 """
 import json
 import os
