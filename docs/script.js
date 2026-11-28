@@ -34,6 +34,13 @@ function openViewer(list, index, from) {
   box.showModal();
 }
 
+// Each apartment's floor plan is a hidden <img class="plan-img"> after its photos: the
+// "Floor plan" button opens it, and stepping through the photos ends on it.
+const marPlan = document.querySelector("[data-gallery] .plan-img");
+if (marPlan) marPhotos.push({ src: marPlan.getAttribute("src"), alt: marPlan.alt });
+const marPlanBtn = marPlan?.closest(".apt").querySelector(".btn-plan");
+marPlanBtn?.addEventListener("click", () => openViewer(marPhotos, marPhotos.length - 1, marPlanBtn));
+
 document.querySelectorAll("[data-gallery] .g").forEach((btn) => {
   btn.addEventListener("click", () => openViewer(marPhotos, Number(btn.dataset.index), btn));
 });
@@ -50,6 +57,8 @@ const groups = [
 groups.forEach((group) => {
   const imgs = [...group.querySelectorAll("img")];
   const list = imgs.map((el) => ({ src: fullSize(el.getAttribute("src")), alt: el.alt }));
+  const planBtn = group.closest(".apt")?.querySelector(".btn-plan");
+  planBtn?.addEventListener("click", () => openViewer(list, list.length - 1, planBtn));
   imgs.forEach((el, i) => {
     el.classList.add("zoomable");
     el.tabIndex = 0;

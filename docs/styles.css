@@ -173,6 +173,8 @@ a { color: inherit; }
 .btn-ghost-dark { border-color: var(--ink); color: var(--ink); margin-top: 1rem; }
 .btn-ghost-dark:hover { background: var(--ink); color: var(--white); }
 .btn-small { padding: .6rem 1.1rem; font-size: .95rem; }
+.btn-plan { cursor: pointer; margin: .5rem 0 0 .4rem; }
+.plan-img { display: none; }
 
 /* Hero: the one loud moment on the page */
 

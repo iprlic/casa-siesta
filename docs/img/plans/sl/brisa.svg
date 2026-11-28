@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 858 690" width="1716" height="1380" font-family="Bricolage Grotesque, Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="12" y="28" font-size="20" font-weight="700" fill="#0d4a57">Brisa · Pritličje</text>
+<rect x="594.4" y="51.4" width="166.4" height="156.0" fill="#dfe6d3"/>
+<rect x="594.4" y="223.0" width="166.4" height="210.6" fill="#f2dca8"/>
+<rect x="594.4" y="439.9" width="166.4" height="224.1" fill="#f2dca8"/>
+<rect x="769.6" y="223.0" width="59.8" height="131.0" fill="#f2dca8"/>
+<rect x="10.4" y="207.4" width="135.2" height="378.6" fill="#f3f4f0"/>
+<rect x="161.2" y="223.0" width="169.5" height="158.6" fill="#eceee8"/>
+<rect x="330.7" y="223.0" width="139.9" height="158.6" fill="#eceee8"/>
+<rect x="476.3" y="223.0" width="102.4" height="158.6" fill="#eceee8"/>
+<rect x="161.2" y="387.4" width="169.5" height="183.0" fill="#eceee8"/>
+<rect x="330.7" y="387.4" width="248.0" height="183.0" fill="#eceee8"/>
+<path d="M 145.6 207.4 L 654.2 207.4 L 654.2 223.0 L 594.4 223.0 L 594.4 664.0 L 658.8 664.0 L 658.8 679.6 L 578.8 679.6 L 578.8 586.0 L 402.5 586.0 L 402.5 570.4 L 578.8 570.4 L 578.8 223.0 L 161.2 223.0 L 161.2 393.6 L 145.6 393.6 L 145.6 207.4 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 145.6 439.4 L 161.2 439.4 L 161.2 570.4 L 350.5 570.4 L 350.5 586.0 L 145.6 586.0 L 145.6 439.4 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 696.3 207.4 L 845.0 207.4 L 845.0 354.9 L 776.4 354.9 L 776.4 679.6 L 705.6 679.6 L 705.6 664.0 L 760.8 664.0 L 760.8 270.4 L 776.4 270.4 L 776.4 354.1 L 829.4 354.1 L 829.4 223.0 L 776.4 223.0 L 776.4 232.9 L 760.8 232.9 L 760.8 223.0 L 696.3 223.0 L 696.3 207.4 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 161.2 381.6 L 293.8 381.6 L 293.8 387.4 L 161.2 387.4 L 161.2 381.6 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 330.7 387.4 L 330.7 381.6 L 333.8 381.6 L 334.9 381.6 L 334.9 223.0 L 343.2 223.0 L 343.2 381.6 L 379.6 381.6 L 379.6 387.4 L 330.7 387.4 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 416.5 387.4 L 416.5 381.6 L 429.4 381.6 L 433.7 381.6 L 433.7 387.4 L 416.5 387.4 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 594.4 433.6 L 760.8 433.6 L 760.8 439.9 L 594.4 439.9 L 594.4 433.6 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 470.6 381.6 L 476.3 381.6 L 476.3 223.0 L 470.6 223.0 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 433.7 387.4 L 535.1 387.4 L 535.1 381.6 L 433.7 381.6 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<path d="M 566.8 387.4 L 578.8 387.4 L 578.8 381.6 L 566.8 381.6 Z" fill="#0d4a57" fill-rule="evenodd"/>
+<text x="678" y="315" text-anchor="middle" font-size="15" font-weight="700" fill="#16252a">Dnevna soba,</text>
+<text x="678" y="333" text-anchor="middle" font-size="15" font-weight="700" fill="#16252a">kuhinja</text>
+<text x="678" y="351" text-anchor="middle" font-size="13" font-weight="400" fill="#3d5a3a">13,0 m²</text>
+<text x="678" y="548" text-anchor="middle" font-size="15" font-weight="700" fill="#16252a">Spalnica</text>
+<text x="678" y="566" text-anchor="middle" font-size="13" font-weight="400" fill="#3d5a3a">13,8 m²</text>
+<g transform="rotate(-90 800 289)">
+<text x="800" y="285" text-anchor="middle" font-size="15" font-weight="700" fill="#16252a">Kopalnica</text>
+<text x="800" y="303" text-anchor="middle" font-size="13" font-weight="400" fill="#3d5a3a">2,7 m²</text>
+</g>
+<text x="678" y="134" text-anchor="middle" font-size="15" font-weight="600" fill="#3d5a3a">Terasa</text>
+<text x="455" y="487" text-anchor="middle" font-size="22" font-weight="700" fill="#9aa39c">Sol</text>
+</svg>

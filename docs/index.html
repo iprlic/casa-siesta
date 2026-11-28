@@ -37,7 +37,7 @@
   <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/newsreader-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=19">
+  <link rel="stylesheet" href="/styles.css?v=20">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -141,7 +141,7 @@
       {
         "@type": "Apartment",
         "name": "Apartment Brisa",
-        "description": "Smaller ground-floor apartment with a new kitchen, using the garden. €80 a night, €100 from 15 July to 15 August.",
+        "description": "Smaller ground-floor apartment with a new kitchen, its own terrace and the garden. €80 a night, €100 from 15 July to 15 August.",
         "floorSize": {
           "@type": "QuantitativeValue",
           "value": 30,
@@ -335,6 +335,7 @@
             <div><dt>Price</dt><dd>€100 a night, €120 from 15 July to 15 August</dd></div>
           </dl>
           <a class="btn btn-wa" href="https://wa.me/38598830940?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Apartment%20Mar." target="_blank" rel="noopener">Ask about Mar</a>
+          <button class="btn btn-ghost btn-plan" type="button">Floor plan</button>
         </div>
         <div class="apt-gallery" data-gallery="mar">
           <button class="g g-main" data-index="0"><img src="/img/mar/01-md.webp" alt="Roof terrace with a sea view" loading="lazy"></button>
@@ -342,6 +343,7 @@
           <button class="g" data-index="5"><img src="/img/mar/06-sm.webp" alt="Kitchen" loading="lazy"></button>
           <button class="g" data-index="10"><img src="/img/mar/11-sm.webp" alt="Double bedroom" loading="lazy"></button>
           <button class="g g-more" data-index="13"><img src="/img/mar/14-sm.webp" alt="Twin bedroom" loading="lazy"><span>All 20 photos</span></button>
+          <img class="plan-img" src="/img/plans/en/mar.svg" alt="Floor plan of Mar, upper floor" hidden>
         </div>
       </article>
 
@@ -349,21 +351,23 @@
         <div class="apt-body">
           <h3 id="brisa-title">Apartment Brisa</h3>
           <p class="apt-sub">The smaller apartment, on the ground floor</p>
-          <p>Brisa is on the ground floor, with one bedroom, a living room with a brand-new kitchen, and a bathroom with a shower and toilet. It suits a couple or a small family, and it's a good choice if you'll spend your days at the beach or out on a boat and want an easy, comfortable base.</p>
+          <p>Brisa is on the ground floor, with one bedroom, a living room with a brand-new kitchen, and a bathroom with a shower and toilet. From the living room you step out onto its own terrace at the back of the house. It suits a couple or a small family, and it's a good choice if you'll spend your days at the beach or out on a boat and want an easy, comfortable base.</p>
           <dl class="facts">
             <div><dt>Sleeps</dt><dd>Up to 4</dd></div>
             <div><dt>Beds</dt><dd>Bunk bed, sofa bed that opens into a double</dd></div>
-            <div><dt>Outside</dt><dd>The garden</dd></div>
+            <div><dt>Outside</dt><dd>Own terrace and the garden</dd></div>
             <div><dt>Size</dt><dd>About 30 m²</dd></div>
             <div><dt>Price</dt><dd>€80 a night, €100 from 15 July to 15 August</dd></div>
           </dl>
           <a class="btn btn-wa" href="https://wa.me/38598830940?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Apartment%20Brisa." target="_blank" rel="noopener">Ask about Brisa</a>
+          <button class="btn btn-ghost btn-plan" type="button">Floor plan</button>
         </div>
         <figure class="apt-single">
           <div class="trio">
             <img class="trio-main" src="/img/brisa/01.webp" alt="Brisa's new kitchen with a black fridge" loading="lazy">
             <img src="/img/brisa/02-sm.webp" alt="Kitchen with the door to the outside" loading="lazy">
             <img src="/img/brisa/03-sm.webp" alt="Tall wooden wardrobe" loading="lazy">
+            <img class="plan-img" src="/img/plans/en/brisa.svg" alt="Floor plan of Brisa, ground floor" hidden>
           </div>
           <figcaption>More photos of Brisa are coming soon. Ask us on WhatsApp and we'll send you some.</figcaption>
         </figure>
@@ -373,7 +377,7 @@
         <div class="apt-body">
           <h3 id="sol-title">Apartment Sol</h3>
           <p class="apt-sub">The ground-floor apartment with a covered terrace</p>
-          <p>Sol takes the rest of the ground floor. It has two bedrooms, one with a queen-size bed and one with a bunk bed and a single bed, a large living room with the kitchen and dining area, and a bathroom. Outside the door is a shaded terrace under a vine and an awning, a good place for long dinners.</p>
+          <p>Sol takes the rest of the ground floor. It has two bedrooms, one with a queen-size bed and one with a bunk bed and a single bed, a living room that opens into the kitchen and dining area, and a bathroom. Outside the door is a shaded terrace under a vine and an awning, a good place for long dinners.</p>
           <dl class="facts">
             <div><dt>Sleeps</dt><dd>Up to 5</dd></div>
             <div><dt>Beds</dt><dd>Queen-size bed, bunk bed, single bed</dd></div>
@@ -382,6 +386,7 @@
             <div><dt>Price</dt><dd>€100 a night, €120 from 15 July to 15 August</dd></div>
           </dl>
           <a class="btn btn-wa" href="https://wa.me/38598830940?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20Apartment%20Sol." target="_blank" rel="noopener">Ask about Sol</a>
+          <button class="btn btn-ghost btn-plan" type="button">Floor plan</button>
         </div>
         <figure class="apt-single">
           <div class="trio quad">
@@ -390,6 +395,7 @@
             <img src="/img/sol/terrace-sm.webp" alt="Sol's shaded terrace under a vine and awning" loading="lazy">
             <img src="/img/sol/loungers-sm.webp" alt="Sun loungers and the barbecue in the garden" loading="lazy">
             <img src="/img/sol/bathroom-sm.webp" alt="Sol's bathroom with a glass shower" loading="lazy">
+            <img class="plan-img" src="/img/plans/en/sol.svg" alt="Floor plan of Sol, ground floor" hidden>
           </div>
           <figcaption>More photos of Sol are coming soon. Ask us on WhatsApp and we'll send you some.</figcaption>
         </figure>
@@ -802,7 +808,7 @@
   "house": "Whole house"
 }
   </script>
-  <script src="/script.js?v=19" defer></script>
+  <script src="/script.js?v=20" defer></script>
   <!-- Cloudflare Web Analytics: cookieless page views, no personal data -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "b1b96d29f8404a1cb64f0145b05ea2eb"}'></script>
 </body>
